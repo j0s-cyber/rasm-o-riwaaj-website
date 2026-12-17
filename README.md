@@ -68,7 +68,7 @@ cd website
 python3 -m http.server 8080
 ```
 
-The enquiry form sends submissions through FormSubmit to `roshanalimbbs@gmail.com` and displays an on-page delivery status. FormSubmit may send a one-time activation email to that inbox after the first real submission; click its confirmation link before expecting enquiries to arrive. Visitors can also use the direct email link if the form service is unavailable.
+The enquiry form opens a prefilled email to `roshanalimbbs@gmail.com`. Visitors review the draft and tap Send in their email app. A direct email link is also provided.
 
 ## Important
 
