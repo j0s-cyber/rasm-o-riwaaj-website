@@ -1,0 +1,19 @@
+{
+  "id": "/rasm-o-riwaaj-website/",
+  "name": "Rasm-o-Riwaaj",
+  "short_name": "Rasm Riwaaj",
+  "description": "Celebrations with soul. Plan your weddings and events with Rasm-o-Riwaaj.",
+  "start_url": "/rasm-o-riwaaj-website/",
+  "scope": "/rasm-o-riwaaj-website/",
+  "display": "standalone",
+  "background_color": "#f8f4ec",
+  "theme_color": "#f8f4ec",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
